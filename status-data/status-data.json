@@ -3,7 +3,7 @@
     "name": "TAG机场",
     "url": "https://tagss.pro",
     "status": "up",
-    "time": 117,
+    "time": 172,
     "avgTime": 225,
     "uptime": "99.93",
     "logs": [
@@ -7186,6 +7186,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 117
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 172
       }
     ]
   },
@@ -7193,7 +7198,7 @@
     "name": "CoffeeCloud 咖啡云",
     "url": "https://aicoffee.app",
     "status": "up",
-    "time": 414,
+    "time": 587,
     "avgTime": 495,
     "uptime": "99.93",
     "logs": [
@@ -14376,6 +14381,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 414
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 587
       }
     ]
   },
@@ -14383,7 +14393,7 @@
     "name": "肥猫云 (FatCat Cloud)",
     "url": "https://a01.fcvipaffa07.cc",
     "status": "up",
-    "time": 383,
+    "time": 281,
     "avgTime": 435,
     "uptime": "99.30",
     "logs": [
@@ -21566,6 +21576,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 383
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 281
       }
     ]
   },
@@ -21573,7 +21588,7 @@
     "name": "Nexitally 奶昔机场",
     "url": "https://nxonearth.com",
     "status": "up",
-    "time": 97,
+    "time": 72,
     "avgTime": 137,
     "uptime": "100.00",
     "logs": [
@@ -28756,6 +28771,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 97
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 72
       }
     ]
   },
@@ -28763,9 +28783,9 @@
     "name": "SNTP 守候网络",
     "url": "https://dash15.newsntp.net",
     "status": "down",
-    "time": 55,
+    "time": 53,
     "avgTime": 839,
-    "uptime": "82.73",
+    "uptime": "82.67",
     "logs": [
       {
         "timestamp": "2026-06-23T07:13:09.300Z",
@@ -35946,6 +35966,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": false,
         "time": 55
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": false,
+        "time": 53
       }
     ]
   },
@@ -35953,7 +35978,7 @@
     "name": "BoostNet",
     "url": "https://999.boostnet1.com",
     "status": "up",
-    "time": 116,
+    "time": 274,
     "avgTime": 227,
     "uptime": "100.00",
     "logs": [
@@ -43136,6 +43161,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 116
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 274
       }
     ]
   },
@@ -43143,7 +43173,7 @@
     "name": "NiceCloud 耐思云",
     "url": "https://nicecloud.co",
     "status": "up",
-    "time": 647,
+    "time": 363,
     "avgTime": 896,
     "uptime": "99.37",
     "logs": [
@@ -50326,6 +50356,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 647
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 363
       }
     ]
   },
@@ -50333,7 +50368,7 @@
     "name": "Yue.to 悦通",
     "url": "https://my.yue.to",
     "status": "up",
-    "time": 71,
+    "time": 56,
     "avgTime": 145,
     "uptime": "96.17",
     "logs": [
@@ -57516,6 +57551,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 71
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 56
       }
     ]
   },
@@ -57523,7 +57563,7 @@
     "name": "星链机场",
     "url": "https://www.xn--mes995ajya725k.com",
     "status": "up",
-    "time": 125,
+    "time": 388,
     "avgTime": 233,
     "uptime": "100.00",
     "logs": [
@@ -64706,6 +64746,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 125
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 388
       }
     ]
   },
@@ -64713,7 +64758,7 @@
     "name": "E-IX 机场",
     "url": "https://cdn.e-ix.org",
     "status": "up",
-    "time": 145,
+    "time": 103,
     "avgTime": 204,
     "uptime": "100.00",
     "logs": [
@@ -71896,6 +71941,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 145
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 103
       }
     ]
   },
@@ -71903,8 +71953,8 @@
     "name": "极速云",
     "url": "https://web.jisujichang.net",
     "status": "up",
-    "time": 1576,
-    "avgTime": 1001,
+    "time": 1431,
+    "avgTime": 1002,
     "uptime": "99.58",
     "logs": [
       {
@@ -79086,6 +79136,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 1576
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 1431
       }
     ]
   },
@@ -79093,7 +79148,7 @@
     "name": "SSR Dog",
     "url": "https://dog.ssrdog.com",
     "status": "up",
-    "time": 615,
+    "time": 361,
     "avgTime": 548,
     "uptime": "99.93",
     "logs": [
@@ -86276,6 +86331,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 615
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 361
       }
     ]
   },
@@ -86283,7 +86343,7 @@
     "name": "WgetCloud",
     "url": "https://b8cfff2a4jquxdbmwbaj.wgetcloud.org",
     "status": "up",
-    "time": 868,
+    "time": 612,
     "avgTime": 825,
     "uptime": "99.79",
     "logs": [
@@ -93466,6 +93526,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 868
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 612
       }
     ]
   },
@@ -93473,7 +93538,7 @@
     "name": "FlyingBird",
     "url": "https://fbinv02.fbaff.cc",
     "status": "up",
-    "time": 722,
+    "time": 544,
     "avgTime": 584,
     "uptime": "99.72",
     "logs": [
@@ -100656,6 +100721,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 722
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 544
       }
     ]
   },
@@ -100663,7 +100733,7 @@
     "name": "青云梯",
     "url": "https://qytcc01a.qingyunti.pro",
     "status": "up",
-    "time": 122,
+    "time": 183,
     "avgTime": 132,
     "uptime": "99.86",
     "logs": [
@@ -107846,6 +107916,11 @@
         "timestamp": "2026-12-23T01:35:52.593Z",
         "up": true,
         "time": 122
+      },
+      {
+        "timestamp": "2026-12-23T07:52:46.922Z",
+        "up": true,
+        "time": 183
       }
     ]
   }
